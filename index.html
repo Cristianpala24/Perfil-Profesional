@@ -32,7 +32,7 @@
 	<link rel="stylesheet" href="css/bootstrap.css">
 
 	<!-- Theme style  -->
-	<link rel="stylesheet" href="css/style.css">
+	<link rel="stylesheet" href="css/style.css?v=20260804">
 
 	<!-- Modernizr JS -->
 	<script src="js/modernizr-2.6.2.min.js"></script>
@@ -47,8 +47,13 @@
 	<div class="fh5co-loader"></div>
 	
 	<div id="page">	
+	<nav class="site-nav" aria-label="Navegación principal">
+		<a class="site-nav__brand" href="#fh5co-header">CP</a>
+		<div class="site-nav__links"><a href="#fh5co-about">Perfil</a><a href="#fh5co-resume">Habilidades</a><a href="#fh5co-work">Proyectos</a><a class="site-nav__cta" href="#fh5co-started">Contacto</a></div>
+	</nav>
 	<header id="fh5co-header" class="fh5co-cover js-fullheight" role="banner" style="background-image:url(images/cover_bg_3.jpg);" data-stellar-background-ratio="0.5">
 		<div class="overlay"></div>
+		<div class="hero-orb hero-orb--one" aria-hidden="true"></div><div class="hero-orb hero-orb--two" aria-hidden="true"></div>
 		<div class="container">
 			<div class="row">
 				<div class="col-md-8 col-md-offset-2 text-center">
@@ -57,14 +62,9 @@
 							<div class="profile-thumb" style="background: url(images/foto\ formal.jpg);"></div>
 							<h1><span>CRISTIAN PALACIO</span></h1>
 							<h3><span>Web Developer / Data Analyst / UX UI Web Designer</span></h3>
-							<p>
-								<ul class="fh5co-social-icons">
-									<li><a href="#"><i class="icon-"></i></a></li>
-									<li><a href="#"><i class="icon-"></i></a></li>
-									<li><a href="https://www.linkedin.com/in/cristian-andres-palacio-mu%C3%B1oz-5a1a94207/"><i class="icon-linkedin2"></i></a></li>
-									<li><a href="https://github.com/Cristianpala24?tab=overview&from=2025-10-01&to=2025-10-01"><i class="icon-github2"></i></a></li>
-								</ul>
-							</p>
+							<p class="hero-highlight">Profesional enfocado en datos, desarrollo web y soluciones digitales que convierten retos operativos en experiencias claras y eficientes.</p>
+							<div class="hero-actions"><a class="hero-button hero-button--primary" href="#fh5co-resume">Ver habilidades</a><a class="hero-button" href="https://wa.link/lh3o5c">Hablemos</a></div>
+							<ul class="fh5co-social-icons" aria-label="Redes profesionales"><li><a href="https://www.linkedin.com/in/cristian-andres-palacio-mu%C3%B1oz-5a1a94207/" aria-label="LinkedIn"><i class="icon-linkedin2"></i></a></li><li><a href="https://github.com/Cristianpala24?tab=overview&from=2025-10-01&to=2025-10-01" aria-label="GitHub"><i class="icon-github2"></i></a></li></ul>
 						</div>
 					</div>
 				</div>
@@ -117,6 +117,35 @@
 					<ul class="timeline">
 						<li class="timeline-heading text-center animate-box">
 							<div><h3>Experiencia</h3></div>
+						</li>
+						<li class="timeline-inverted animate-box">
+							<div class="timeline-badge"><i class="icon-suitcase"></i></div>
+							<div class="timeline-panel">
+								<div class="timeline-heading">
+									<h3 class="timeline-title">Auxiliar de departamento II · LDC Soluciones y Experiencias Digitales Negocios</h3>
+									<span class="company">Bancolombia · Jornada completa · abr. 2026 - actualidad · 5 meses</span>
+								</div>
+								<div class="timeline-body">
+									<p>Apoyo en iniciativas de soluciones y experiencias digitales para negocios, con enfoque en la mejora de procesos y necesidades del cliente.</p>
+								</div>
+							</div>
+						</li>
+						<li class="animate-box timeline-unverted">
+							<div class="timeline-badge"><i class="icon-suitcase"></i></div>
+							<div class="timeline-panel">
+								<div class="timeline-heading">
+									<h3 class="timeline-title">Auxiliar de oficina Posventa Pyme</h3>
+									<span class="company">Bancolombia · Contrato temporal · oct. 2025 - abr. 2026 · 7 meses</span>
+								</div>
+								<div class="timeline-body">
+									<p>Comunicación estratégica con clientes Pyme y Empresas, orientada a la migración de canales y la optimización de la experiencia posventa.</p>
+									<ul class="timeline-points">
+										<li>Diseño de manuales y apoyo en la migración de canales.</li>
+										<li>Gestión de bases de datos y análisis de información.</li>
+										<li>Creación de tableros en Power BI, macros e implementación de agentes declaratorios con IA.</li>
+									</ul>
+								</div>
+							</div>
 						</li>
 						<li class="animate-box timeline-unverted">
 							<div class="timeline-badge"><i class="icon-suitcase"></i></div>
@@ -299,37 +328,17 @@
 		<div class="container">
 			<div class="row">
 				<div class="col-md-8 col-md-offset-2 text-center fh5co-heading">
-					<h2>Skills</h2>
+					<h2>Habilidades y herramientas TI</h2>
+					<p>Herramientas técnicas organizadas por área de especialidad.</p>
 				</div>
 			</div>
-			<div class="row row-pb-md">
-				<div class="col-md-3 col-sm-6 col-xs-12 text-center">
-					<div class="chart" data-percent="95"><span><strong>HTML5</strong>95%</span></div>
-				</div>
-				<div class="col-md-3 col-sm-6 col-xs-12 text-center">
-					<div class="chart" data-percent="93"><span><strong>CSS3</strong>93%</span></div>
-				</div>
-				<div class="col-md-3 col-sm-6 col-xs-12 text-center">
-					<div class="chart" data-percent="80"><span><strong>JavaScript</strong>80%</span></div>
-				</div>
-
-				<div class="col-md-3 col-sm-6 col-xs-12 text-center">
-					<div class="chart" data-percent="60"><span><strong>React.js</strong>60%</span></div>
-				</div>
-				<div class="col-md-3 col-sm-6 col-xs-12 text-center">
-					<div class="chart" data-percent="85"><span><strong>Adobe XD</strong>85%</span></div>
-				</div>
-				<div class="col-md-3 col-sm-6 col-xs-12 text-center">
-					<div class="chart" data-percent="70"><span><strong>WordPress</strong>70%</span></div>
-				</div>
-				<div class="col-md-3 col-sm-6 col-xs-12 text-center">
-					<div class="chart" data-percent="85"><span><strong>PowerBI</strong>85%</span></div>
-				</div>
-				<div class="col-md-3 col-sm-6 col-xs-12 text-center">
-					<div class="chart" data-percent="90"><span><strong>Canva</strong>90%</span></div>
-				</div>
-				
-			<!-- </div>
+			<div class="skills-grid" aria-label="Habilidades técnicas">
+				<article class="skill-category"><div class="skill-category__icon"><i class="icon-code"></i></div><h3>Desarrollo web</h3><div class="skill-tags"><span>HTML5</span><span>CSS3</span><span>JavaScript</span><span>React.js</span></div></article>
+				<article class="skill-category"><div class="skill-category__icon"><i class="icon-pencil"></i></div><h3>Diseño UX/UI</h3><div class="skill-tags"><span>Adobe XD</span><span>Canva</span><span>Diseño de interfaces</span></div></article>
+				<article class="skill-category"><div class="skill-category__icon"><i class="icon-bargraph"></i></div><h3>Datos y visualización</h3><div class="skill-tags"><span>Power BI</span><span>Análisis de datos</span><span>Dashboards</span></div></article>
+				<article class="skill-category"><div class="skill-category__icon"><i class="icon-cogs"></i></div><h3>Gestión web</h3><div class="skill-tags"><span>WordPress</span><span>Gestión de contenidos</span><span>SEO básico</span></div></article>
+			</div>
+			<!--
 			<div class="row">
 				<div class="col-md-6">
 					<div class="progress-wrap">
@@ -402,6 +411,8 @@
 			</div>
 		</div>
 	</div> -->
+		</div>
+	</div>
 
 	<div id="fh5co-work" class="fh5co-bg-dark">
 		<div class="container">

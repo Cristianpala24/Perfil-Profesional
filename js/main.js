@@ -36,7 +36,16 @@
 
 	// Parallax
 	var parallax = function() {
-		$(window).stellar();
+		if (!isMobile.any() && !window.matchMedia('(prefers-reduced-motion: reduce)').matches) $(window).stellar();
+	};
+
+	var modernInteractions = function() {
+		var nav = document.querySelector('.site-nav');
+		window.addEventListener('scroll', function () { if (nav) nav.classList.toggle('is-scrolled', window.scrollY > 24); }, { passive: true });
+		if ('IntersectionObserver' in window && !window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+			var observer = new IntersectionObserver(function(entries) { entries.forEach(function(entry) { if (entry.isIntersecting) { entry.target.classList.add('is-visible'); observer.unobserve(entry.target); } }); }, { threshold: .12 });
+			document.querySelectorAll('.timeline-panel, .feature-left, #fh5co-work .work, .chart').forEach(function(element) { element.classList.add('reveal-on-scroll'); observer.observe(element); });
+		}
 	};
 
 	var contentWayPoint = function() {
@@ -141,6 +150,7 @@
 		loaderPage();
 		fullHeight();
 		parallax();
+		modernInteractions();
 		// pieChart();
 		skillsWayPoint();
 	});
